@@ -1,0 +1,14 @@
+earthengine-api
+geopandas
+shapely
+rasterio
+numpy
+scikit-learn
+torch
+torchvision
+requests
+matplotlib
+
+# Примечания:
+# - google.colab предоставляется средой Colab, отдельной установки не требует.
+# - use_croma клонируется в рантайме из github.com/antofuller/CROMA (см. ноутбуки).
